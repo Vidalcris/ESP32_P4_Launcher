@@ -1,0 +1,1 @@
+https://raw.githubusercontent.com/Vidalcris/ESP32_P4_Launcher/papp-store/store/apps.json
