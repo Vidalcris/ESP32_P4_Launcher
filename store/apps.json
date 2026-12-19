@@ -4,13 +4,13 @@
     {
       "id": "cris.pontcncgate",
       "name": "PontCNC Gate",
-      "version": "0.2.4",
+      "version": "0.2.5",
       "folder": "",
       "dir": "pontcnc_gate",
       "file": "pontcnc_gate.papp",
-      "url": "https://raw.githubusercontent.com/Vidalcris/ESP32_P4_Launcher/papp-store/store/papps/pontcnc_gate.papp?v=da7cf4bb466afd80",
-      "size": 1160268,
-      "sha256": "da7cf4bb466afd80572ee2d12fa49778c6ab067e232154e459f6e1cfa6f2178e",
+      "url": "https://raw.githubusercontent.com/Vidalcris/ESP32_P4_Launcher/papp-store/store/papps/pontcnc_gate.papp?v=417bd035106e556c",
+      "size": 1160972,
+      "sha256": "417bd035106e556c0b97b9841c44459de9101c759a29ec72f8fc386981f7a863",
       "icon": "https://raw.githubusercontent.com/Vidalcris/ESP32_P4_Launcher/papp-store/store/papps/pontcnc_gate.png",
       "category": "tools",
       "description": "Validation PontCNC : filaments au repos, envoi manuel, config radio sur microSD"
