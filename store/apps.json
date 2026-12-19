@@ -18,16 +18,16 @@
     {
       "id": "vidal.demo1",
       "name": "Demo1 P4",
-      "version": "0.4.0",
+      "version": "0.5.0",
       "folder": "",
       "dir": "demo1",
       "file": "demo1.papp",
-      "url": "https://raw.githubusercontent.com/Vidalcris/ESP32_P4_Launcher/papp-store/store/papps/demo1.papp?v=9021ffb261049949",
-      "size": 116484,
-      "sha256": "9021ffb261049949a4733ef582566cc7870fb6c1634e9d0b337cf862b0ddbeaa",
+      "url": "https://raw.githubusercontent.com/Vidalcris/ESP32_P4_Launcher/papp-store/store/papps/demo1.papp?v=1dd55a5e1abd6827",
+      "size": 149024,
+      "sha256": "1dd55a5e1abd6827c5b771fa40c3e2925bccbb0a28b8eae26fefc5448aec5af1",
       "icon": "https://raw.githubusercontent.com/Vidalcris/ESP32_P4_Launcher/papp-store/store/papps/demo1.png",
       "category": "tools",
-      "description": "Six scenes en 800x480 sur Guition 4.3. Touchez pour changer de scene. Deux tailles de texte et mode sans texte."
+      "description": "Six scenes, 400x240 ou 800x480, menu, immersion, quatre modes de texte et memoire libre."
     },
     {
       "id": "cris.cuquidemo",
