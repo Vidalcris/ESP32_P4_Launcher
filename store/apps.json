@@ -18,13 +18,13 @@
     {
       "id": "vidal.demo1",
       "name": "Demo1 P4",
-      "version": "0.1.0",
+      "version": "0.2.0",
       "folder": "",
       "dir": "demo1",
       "file": "demo1.papp",
-      "url": "https://raw.githubusercontent.com/Vidalcris/ESP32_P4_Launcher/papp-store/store/papps/demo1.papp?v=adb9da8fc0214046",
-      "size": 85540,
-      "sha256": "adb9da8fc021404696451062ccf4f2350a60b8864b76b81984e33fdfac5c3dd0",
+      "url": "https://raw.githubusercontent.com/Vidalcris/ESP32_P4_Launcher/papp-store/store/papps/demo1.papp?v=b9d58e0fdf7ce9f4",
+      "size": 92300,
+      "sha256": "b9d58e0fdf7ce9f47685b5b4876e4901241f3c81b6b3d8a54890be1655a4bc6a",
       "icon": "https://raw.githubusercontent.com/Vidalcris/ESP32_P4_Launcher/papp-store/store/papps/demo1.png",
       "category": "tools",
       "description": "Demo PontCNC en 800x480 sur Guition 4.3. Damier, metaballs, labyrinthe, tunnel et mer. FPS et temps de rendu."
