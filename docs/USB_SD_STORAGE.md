@@ -8,8 +8,10 @@ so nothing on the board can touch the card while the PC owns it.
 
 Eject the drive in the PC's operating system: the PC sends SCSI START STOP UNIT (eject) and 3 s later
 the board restarts into the normal launcher and mounts the card again. Holding the on-screen button
-for two seconds does the same, for hosts that don't send the eject (eject there first anyway). A
-disconnect or suspend is not taken as a safe eject.
+for two seconds is the fallback for hosts that do not send the eject command. Finish all transfers
+and safely remove the drive in the host OS before using this fallback. The button fills as you hold
+it and resets when you release or leave the touch target. A disconnect or suspend is not taken as
+a safe eject.
 
 - Full-speed USB: about 1 MB/s at best. Fine for configs, saves and ROMs; slow for gigabytes
   (the Wi-Fi file manager or a card reader is faster for those).
@@ -45,8 +47,14 @@ This runs the callback code with mocked SDMMC and TinyUSB: unaligned and multi-s
 neighbouring bytes kept, DMA alignment, out-of-range rejection, eject and latched errors. It is not a
 USB or hardware test.
 
+The screen and hold loop also have a mocked host test: `python tests/host/usb_storage_ui_test.py`.
+It checks hold duration, cancellation, host eject, unplug, and screen bounds.
+
 Hardware checklist:
 - Settings button and screen; the PC sees the drive with the right capacity.
+- Eject on the PC: automatic return after 3 s. For a host that does not send eject, safely remove
+  the drive and hold the on-screen button: progress fills over 2 s, and release or dragging outside
+  immediately cancels it. A USB disconnect alone must not trigger return.
 - Copy / edit / rename / delete small and large files, compare SHA-256 from the PC before and after,
   eject, hold, and check the launcher lists the apps and files.
 - Cancel, no card, a DevLink transfer or an app running (refused), repeated cycles, unplug without
