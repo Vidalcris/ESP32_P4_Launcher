@@ -28,6 +28,20 @@
       "icon": "https://raw.githubusercontent.com/Vidalcris/ESP32_P4_Launcher/papp-store/store/papps/demo1.png",
       "category": "tools",
       "description": "Six scenes en 800x480 sur Guition 4.3. Touchez pour changer de scene. Deux tailles de texte et mode sans texte."
+    },
+    {
+      "id": "cris.cuquidemo",
+      "name": "Cuqui Demo",
+      "version": "0.1.0",
+      "folder": "",
+      "dir": "cuqui_demo",
+      "file": "cuqui_demo.papp",
+      "url": "https://raw.githubusercontent.com/Vidalcris/ESP32_P4_Launcher/papp-store/store/papps/cuqui_demo.papp?v=233a78d3d340810a",
+      "size": 5648,
+      "sha256": "233a78d3d340810ab4d761072ae79059f73602592c3f668f0dd187b295292643",
+      "icon": "https://raw.githubusercontent.com/Vidalcris/ESP32_P4_Launcher/papp-store/store/papps/cuqui_demo.png",
+      "category": "tools",
+      "description": "Demo demoscene 320x200 : raster bars, scrolltext, metaballs, plasma, tunnel. Touchez pour changer de scene."
     }
   ]
 }
