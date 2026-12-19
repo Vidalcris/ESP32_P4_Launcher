@@ -18,16 +18,16 @@
     {
       "id": "vidal.demo1",
       "name": "Demo1 P4",
-      "version": "0.3.0",
+      "version": "0.4.0",
       "folder": "",
       "dir": "demo1",
       "file": "demo1.papp",
-      "url": "https://raw.githubusercontent.com/Vidalcris/ESP32_P4_Launcher/papp-store/store/papps/demo1.papp?v=3a3e0c6c4089dc19",
-      "size": 110124,
-      "sha256": "3a3e0c6c4089dc1936d4970d57537ff3be11e511fcbdb720faa57bb382b800f9",
+      "url": "https://raw.githubusercontent.com/Vidalcris/ESP32_P4_Launcher/papp-store/store/papps/demo1.papp?v=9021ffb261049949",
+      "size": 116484,
+      "sha256": "9021ffb261049949a4733ef582566cc7870fb6c1634e9d0b337cf862b0ddbeaa",
       "icon": "https://raw.githubusercontent.com/Vidalcris/ESP32_P4_Launcher/papp-store/store/papps/demo1.png",
       "category": "tools",
-      "description": "Six scenes en 800x480 sur Guition 4.3 avec Morph 3D, texte defilant optionnel et mesure des FPS."
+      "description": "Six scenes en 800x480 sur Guition 4.3. Touchez pour changer de scene. Deux tailles de texte et mode sans texte."
     }
   ]
 }
