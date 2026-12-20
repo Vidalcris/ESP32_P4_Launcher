@@ -18,16 +18,16 @@
     {
       "id": "vidal.demo1",
       "name": "Demo1 P4",
-      "version": "0.5.0",
+      "version": "0.6.0",
       "folder": "",
       "dir": "demo1",
       "file": "demo1.papp",
-      "url": "https://raw.githubusercontent.com/Vidalcris/ESP32_P4_Launcher/papp-store/store/papps/demo1.papp?v=1dd55a5e1abd6827",
-      "size": 149024,
-      "sha256": "1dd55a5e1abd6827c5b771fa40c3e2925bccbb0a28b8eae26fefc5448aec5af1",
+      "url": "https://raw.githubusercontent.com/Vidalcris/ESP32_P4_Launcher/papp-store/store/papps/demo1.papp?v=4aaa49f6fef527d8",
+      "size": 172008,
+      "sha256": "4aaa49f6fef527d8ff82f58a48105c6aac8f6df09d2fc11db970baec4ec7af19",
       "icon": "https://raw.githubusercontent.com/Vidalcris/ESP32_P4_Launcher/papp-store/store/papps/demo1.png",
       "category": "tools",
-      "description": "Six scenes, 400x240 ou 800x480, menu, immersion, quatre modes de texte et memoire libre."
+      "description": "Sept scenes dont Abysses, trois poissons-lanternes et algues vivantes. 400x240 ou 800x480, immersion et menu."
     },
     {
       "id": "cris.cuquidemo",
