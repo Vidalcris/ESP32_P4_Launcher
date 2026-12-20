@@ -18,13 +18,13 @@
     {
       "id": "vidal.demo1",
       "name": "Demo1 P4",
-      "version": "0.6.0",
+      "version": "0.6.1",
       "folder": "",
       "dir": "demo1",
       "file": "demo1.papp",
-      "url": "https://raw.githubusercontent.com/Vidalcris/ESP32_P4_Launcher/papp-store/store/papps/demo1.papp?v=4aaa49f6fef527d8",
-      "size": 172008,
-      "sha256": "4aaa49f6fef527d8ff82f58a48105c6aac8f6df09d2fc11db970baec4ec7af19",
+      "url": "https://raw.githubusercontent.com/Vidalcris/ESP32_P4_Launcher/papp-store/store/papps/demo1.papp?v=298b65391e99932e",
+      "size": 266664,
+      "sha256": "298b65391e99932ecdec16d4f50c825c6b1fdfeb9e6eb90f799337c172b80683",
       "icon": "https://raw.githubusercontent.com/Vidalcris/ESP32_P4_Launcher/papp-store/store/papps/demo1.png",
       "category": "tools",
       "description": "Sept scenes dont Abysses, trois poissons-lanternes et algues vivantes. 400x240 ou 800x480, immersion et menu."
