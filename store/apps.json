@@ -18,13 +18,13 @@
     {
       "id": "vidal.demo1",
       "name": "P4 Silicon Dream",
-      "version": "0.6.2",
+      "version": "0.6.3",
       "folder": "",
       "dir": "demo1",
       "file": "demo1.papp",
-      "url": "https://raw.githubusercontent.com/Vidalcris/ESP32_P4_Launcher/papp-store/store/papps/demo1.papp?v=6fb36f9c549e3a10",
-      "size": 266664,
-      "sha256": "6fb36f9c549e3a109205c977aab83ce0e9f53fe4b45280282789a9c921d2ad74",
+      "url": "https://raw.githubusercontent.com/Vidalcris/ESP32_P4_Launcher/papp-store/store/papps/demo1.papp?v=c9303a497f210994",
+      "size": 275480,
+      "sha256": "c9303a497f21099478e2d57fbc5995a3e78fdc48e3c92d22a779418b9ff7a6c3",
       "icon": "https://raw.githubusercontent.com/Vidalcris/ESP32_P4_Launcher/papp-store/store/papps/demo1.png",
       "category": "education",
       "description": "Sept scenes dont Abysses, trois poissons-lanternes et algues vivantes. 400x240 ou 800x480, immersion et menu."
