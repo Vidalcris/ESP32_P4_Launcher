@@ -42,6 +42,20 @@
       "icon": "https://raw.githubusercontent.com/Vidalcris/ESP32_P4_Launcher/papp-store/store/papps/cuqui_demo.png",
       "category": "tools",
       "description": "Demo demoscene 320x200 : raster bars, scrolltext, metaballs, plasma, tunnel. Touchez pour changer de scene."
+    },
+    {
+      "id": "cris.gatememoire",
+      "name": "Gate Mémoire",
+      "version": "0.3.0",
+      "folder": "",
+      "dir": "gate_memoire",
+      "file": "gate_memoire.papp",
+      "url": "https://raw.githubusercontent.com/Vidalcris/ESP32_P4_Launcher/papp-store/store/papps/gate_memoire.papp?v=cbc98da17c0b2239",
+      "size": 1170080,
+      "sha256": "cbc98da17c0b2239cecf4ce1e146191df8bd5a9e74fc14d3997dff9e3c917470",
+      "icon": "https://raw.githubusercontent.com/Vidalcris/ESP32_P4_Launcher/papp-store/store/papps/gate_memoire.png",
+      "category": "tools",
+      "description": "Essai PontCNC à part. Cinq bulbes dessinent et portent l’œuf. Un poisson au repos. Commandes réelles."
     }
   ]
 }
