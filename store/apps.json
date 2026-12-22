@@ -45,17 +45,17 @@
     },
     {
       "id": "cris.gatememoire",
-      "name": "Gate Mémoire",
-      "version": "0.3.1",
+      "name": "Gate Memoire",
+      "version": "0.3.2",
       "folder": "",
       "dir": "gate_memoire",
       "file": "gate_memoire.papp",
-      "url": "https://raw.githubusercontent.com/Vidalcris/ESP32_P4_Launcher/papp-store/store/papps/gate_memoire.papp?v=89fbfaf3b266cdd0",
-      "size": 1172400,
-      "sha256": "89fbfaf3b266cdd07a7a81da491a675665a02b310a95c28e0679aafabaf3e620",
+      "url": "https://raw.githubusercontent.com/Vidalcris/ESP32_P4_Launcher/papp-store/store/papps/gate_memoire.papp?v=bfea626e302f4a4f",
+      "size": 1170928,
+      "sha256": "bfea626e302f4a4f400c05e10baf5a13d37784482082c474097e7a2756d769d1",
       "icon": "https://raw.githubusercontent.com/Vidalcris/ESP32_P4_Launcher/papp-store/store/papps/gate_memoire.png",
       "category": "tools",
-      "description": "Essai PontCNC à part. Cinq bulbes dessinent et portent l’œuf, fibres libérées à l’envoi, compression au vidage. Poisson rare (45–90 min). Commandes réelles."
+      "description": "Volume du maitre: oeuf maintenu apres envoi, lumiere pulsante pendant le transfert. Bouton VIDER unique, liberation des fibres. Poisson rare."
     }
   ]
 }
