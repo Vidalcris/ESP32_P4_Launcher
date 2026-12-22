@@ -46,16 +46,16 @@
     {
       "id": "cris.gatememoire",
       "name": "Gate Mémoire",
-      "version": "0.3.0",
+      "version": "0.3.1",
       "folder": "",
       "dir": "gate_memoire",
       "file": "gate_memoire.papp",
-      "url": "https://raw.githubusercontent.com/Vidalcris/ESP32_P4_Launcher/papp-store/store/papps/gate_memoire.papp?v=cbc98da17c0b2239",
-      "size": 1170080,
-      "sha256": "cbc98da17c0b2239cecf4ce1e146191df8bd5a9e74fc14d3997dff9e3c917470",
+      "url": "https://raw.githubusercontent.com/Vidalcris/ESP32_P4_Launcher/papp-store/store/papps/gate_memoire.papp?v=89fbfaf3b266cdd0",
+      "size": 1172400,
+      "sha256": "89fbfaf3b266cdd07a7a81da491a675665a02b310a95c28e0679aafabaf3e620",
       "icon": "https://raw.githubusercontent.com/Vidalcris/ESP32_P4_Launcher/papp-store/store/papps/gate_memoire.png",
       "category": "tools",
-      "description": "Essai PontCNC à part. Cinq bulbes dessinent et portent l’œuf. Un poisson au repos. Commandes réelles."
+      "description": "Essai PontCNC à part. Cinq bulbes dessinent et portent l’œuf, fibres libérées à l’envoi, compression au vidage. Poisson rare (45–90 min). Commandes réelles."
     }
   ]
 }
