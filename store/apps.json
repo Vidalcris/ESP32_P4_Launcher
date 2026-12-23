@@ -46,16 +46,16 @@
     {
       "id": "cris.gatememoire",
       "name": "Gate Memoire",
-      "version": "0.3.3",
+      "version": "0.3.4",
       "folder": "",
       "dir": "gate_memoire",
       "file": "gate_memoire.papp",
-      "url": "https://raw.githubusercontent.com/Vidalcris/ESP32_P4_Launcher/papp-store/store/papps/gate_memoire.papp?v=af8716b8c116d712",
-      "size": 1172256,
-      "sha256": "af8716b8c116d71285e57176bc084cf7888e32d13610abd64eb3a183ac1623a1",
+      "url": "https://raw.githubusercontent.com/Vidalcris/ESP32_P4_Launcher/papp-store/store/papps/gate_memoire.papp?v=c13a0d4746b95f0f",
+      "size": 1173920,
+      "sha256": "c13a0d4746b95f0f3b21cdd7a2bc419188db14f06d9171e9a43190ff2e101616",
       "icon": "https://raw.githubusercontent.com/Vidalcris/ESP32_P4_Launcher/papp-store/store/papps/gate_memoire.png",
       "category": "tools",
-      "description": "Oeuf du volume maitre. Envoi auto apres analyse sans alerte, vidage auto apres confirmation. VIDER conserve le dernier volume CNC."
+      "description": "Oeuf du volume maitre. Envoi et vidage automatiques. Liberation des fibres optimisee, dernier volume CNC conserve."
     }
   ]
 }
