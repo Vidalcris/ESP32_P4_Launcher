@@ -46,16 +46,16 @@
     {
       "id": "cris.gatememoire",
       "name": "Gate Memoire",
-      "version": "0.3.2",
+      "version": "0.3.3",
       "folder": "",
       "dir": "gate_memoire",
       "file": "gate_memoire.papp",
-      "url": "https://raw.githubusercontent.com/Vidalcris/ESP32_P4_Launcher/papp-store/store/papps/gate_memoire.papp?v=bfea626e302f4a4f",
-      "size": 1170928,
-      "sha256": "bfea626e302f4a4f400c05e10baf5a13d37784482082c474097e7a2756d769d1",
+      "url": "https://raw.githubusercontent.com/Vidalcris/ESP32_P4_Launcher/papp-store/store/papps/gate_memoire.papp?v=af8716b8c116d712",
+      "size": 1172256,
+      "sha256": "af8716b8c116d71285e57176bc084cf7888e32d13610abd64eb3a183ac1623a1",
       "icon": "https://raw.githubusercontent.com/Vidalcris/ESP32_P4_Launcher/papp-store/store/papps/gate_memoire.png",
       "category": "tools",
-      "description": "Volume du maitre: oeuf maintenu apres envoi, lumiere pulsante pendant le transfert. Bouton VIDER unique, liberation des fibres. Poisson rare."
+      "description": "Oeuf du volume maitre. Envoi auto apres analyse sans alerte, vidage auto apres confirmation. VIDER conserve le dernier volume CNC."
     }
   ]
 }
