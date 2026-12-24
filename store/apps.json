@@ -46,16 +46,16 @@
     {
       "id": "cris.gatememoire",
       "name": "Gate Memoire",
-      "version": "0.3.5",
+      "version": "0.3.6",
       "folder": "",
       "dir": "gate_memoire",
       "file": "gate_memoire.papp",
-      "url": "https://raw.githubusercontent.com/Vidalcris/ESP32_P4_Launcher/papp-store/store/papps/gate_memoire.papp?v=4719f3950f29481c",
-      "size": 1176624,
-      "sha256": "4719f3950f29481ce5726cd4a7c2995ee1a2ba8adb8f478e1a49670ac4e336ca",
+      "url": "https://raw.githubusercontent.com/Vidalcris/ESP32_P4_Launcher/papp-store/store/papps/gate_memoire.papp?v=1915b1f5bb9f0f6d",
+      "size": 1176880,
+      "sha256": "1915b1f5bb9f0f6dfb813739d0438e5b3627cda9a57b0483d3d468c9a5840c84",
       "icon": "https://raw.githubusercontent.com/Vidalcris/ESP32_P4_Launcher/papp-store/store/papps/gate_memoire.png",
       "category": "tools",
-      "description": "Oeuf du volume maitre. Envoi et vidage automatiques. Parametres et delai de vidage de 0 a 10 s. Dernier volume CNC conserve."
+      "description": "Oeuf du volume PC. PC sans CNC : envoi et vidage bloques. Delai de vidage auto 0 a 120 s par 5 s."
     }
   ]
 }
