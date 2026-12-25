@@ -60,16 +60,16 @@
   {
    "id": "cris.gatecockpit",
    "name": "Gate Cockpit",
-   "version": "0.3.10",
+   "version": "0.3.11",
    "folder": "",
    "dir": "gate_cockpit",
    "file": "gate_cockpit.papp",
-   "url": "https://raw.githubusercontent.com/Vidalcris/ESP32_P4_Launcher/papp-store/store/papps/gate_cockpit.papp?v=706072966f2f8dbe",
-   "size": 461672,
-   "sha256": "706072966f2f8dbe879e510d99dee56e955b3b81ab124444438badb93021c13f",
+   "url": "https://raw.githubusercontent.com/Vidalcris/ESP32_P4_Launcher/papp-store/store/papps/gate_cockpit.papp?v=8eccc918282bedab",
+   "size": 465060,
+   "sha256": "8eccc918282bedab8e75f7d263978734bab44faccd1a9b9fafc0168f038474ef",
    "icon": "https://raw.githubusercontent.com/Vidalcris/ESP32_P4_Launcher/papp-store/store/papps/gate_cockpit.png",
    "category": "tools",
-   "description": "Planete-oeuf dans un cockpit organique, levre de hublot marquee, fluide moteur de mouvement, fumee recentree qui derive doucement vers le centre, oeuf orange pendant le transfert, eclairs-dragons en orbite reguliere, supernova illuminante a flash volumetrique, coeur qui pulse, trois boutons."
+   "description": "Planete-oeuf dans un cockpit organique, levre de hublot marquee, fluide moteur de mouvement, fumee multicolore en palettes au repos et en supernova (appui hublot sans oeuf pour changer, derniere palette en derive chromatique constante), couleur d'oeuf quand il est present, oeuf orange pendant le transfert, supernova illuminante a flash volumetrique, trois boutons."
   }
  ]
 }
