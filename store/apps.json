@@ -60,13 +60,13 @@
   {
    "id": "cris.gatecockpit",
    "name": "Gate Cockpit",
-   "version": "0.3.0",
+   "version": "0.3.1",
    "folder": "",
    "dir": "gate_cockpit",
    "file": "gate_cockpit.papp",
-   "url": "https://raw.githubusercontent.com/Vidalcris/ESP32_P4_Launcher/papp-store/store/papps/gate_cockpit.papp?v=9b59e5bf6c11bc56",
-   "size": 408296,
-   "sha256": "9b59e5bf6c11bc56fa35a1f27f6955c60d1d8be010234073dd44573fcf4c2b18",
+   "url": "https://raw.githubusercontent.com/Vidalcris/ESP32_P4_Launcher/papp-store/store/papps/gate_cockpit.papp?v=e5b84f704a60c135",
+   "size": 412828,
+   "sha256": "e5b84f704a60c13505c7f8ce12bc97f99a37dc02107d334c95c9b5bde7260556",
    "icon": "https://raw.githubusercontent.com/Vidalcris/ESP32_P4_Launcher/papp-store/store/papps/gate_cockpit.png",
    "category": "tools",
    "description": "Planete-oeuf dans l'espace, fluide moteur de mouvement, naissance et coeur qui pulse, supernova en fumee, trois boutons."
