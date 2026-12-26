@@ -60,13 +60,13 @@
   {
    "id": "cris.gatecockpit",
    "name": "Gate Cockpit",
-   "version": "0.3.29",
+   "version": "0.3.30",
    "folder": "",
    "dir": "gate_cockpit",
    "file": "gate_cockpit.papp",
-   "url": "https://raw.githubusercontent.com/Vidalcris/ESP32_P4_Launcher/papp-store/store/papps/gate_cockpit.papp?v=6b20b8035c01bc19",
-   "size": 497344,
-   "sha256": "6b20b8035c01bc19893b5cef171a63769f27fba462d05c0e196c26c0f863df91",
+   "url": "https://raw.githubusercontent.com/Vidalcris/ESP32_P4_Launcher/papp-store/store/papps/gate_cockpit.papp?v=67652aa0c5fd1de8",
+   "size": 497072,
+   "sha256": "67652aa0c5fd1de8d03f9f046de4b890e87be20446639583a622d00f373b5f54",
    "icon": "https://raw.githubusercontent.com/Vidalcris/ESP32_P4_Launcher/papp-store/store/papps/gate_cockpit.png",
    "category": "tools",
    "description": "Planete-oeuf dans un cockpit organique, fluide moteur de mouvement, trois familles de fumee combinables en derive aleatoire sans saut avec conservation de presence, variations vivantes par humeurs (calme, vivant, tempete, lumineux, magic), fenetre de reglages, palettes au repos, supernova illuminante, trois boutons."
