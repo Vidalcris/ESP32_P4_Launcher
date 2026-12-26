@@ -60,16 +60,16 @@
   {
    "id": "cris.gatecockpit",
    "name": "Gate Cockpit",
-   "version": "0.3.22",
+   "version": "0.3.23",
    "folder": "",
    "dir": "gate_cockpit",
    "file": "gate_cockpit.papp",
-   "url": "https://raw.githubusercontent.com/Vidalcris/ESP32_P4_Launcher/papp-store/store/papps/gate_cockpit.papp?v=4497cdda4bc95341",
-   "size": 481500,
-   "sha256": "4497cdda4bc953417fc8c7771de8ff4f77fa1e5453d51df38469132100da2373",
+   "url": "https://raw.githubusercontent.com/Vidalcris/ESP32_P4_Launcher/papp-store/store/papps/gate_cockpit.papp?v=59b387fa3453927b",
+   "size": 489824,
+   "sha256": "59b387fa3453927b318bb0f98e53bfba9b1cb965205e768a62817f47e93a8bcb",
    "icon": "https://raw.githubusercontent.com/Vidalcris/ESP32_P4_Launcher/papp-store/store/papps/gate_cockpit.png",
    "category": "tools",
-   "description": "Planete-oeuf dans un cockpit organique, levre de hublot marquee, fluide moteur de mouvement, fumee multicolore en palettes au repos et en supernova (appui hublot sans oeuf pour changer, derniere palette en derive chromatique constante), huit patterns de mouvement vectoriels aleatoires en fondu croise qui complexifient l'histoire de la fumee au repos et autour de la planete, couleur d'oeuf quand il est present, oeuf orange pendant le transfert, supernova illuminante a flash volumetrique, trois boutons."
+   "description": "Planete-oeuf dans un cockpit organique, fluide moteur de mouvement, trois familles de fumee combinables (naissance A-E, influence 1-8, sortie) en derive aleatoire sans saut avec conservation de presence, palettes au repos, oeuf orange pendant le transfert, supernova illuminante, trois boutons."
   }
  ]
 }
